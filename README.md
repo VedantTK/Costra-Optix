@@ -1,6 +1,4 @@
-# Costra Optix - Multi-Cloud Cost Intelligence Dashboard
-
-![Costra Optix Logo](frontend/public/vite.svg)
+# CostraOptiX - Multi-Cloud Cost Intelligence platform
 
 Costra Optix is a premium, open-source Cloud Cost Management and Optimization platform. It provides a unified view of your spending across AWS, Azure, and Google Cloud, helping teams identify waste and optimize their cloud infrastructure.
 
